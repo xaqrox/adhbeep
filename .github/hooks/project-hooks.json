@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "hooks": {
+    "postToolUse": [
+      {
+        "type": "command",
+        "bash": "./copilot-adhbeep-success.sh",
+        "timeoutSec": 5
+      }
+    ],
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "./copilot-adhbeep-alert.sh",
+        "timeoutSec": 5
+      }
+    ]
+  }
+}

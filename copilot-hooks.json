@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "hooks": {
+    "postToolUse": [
+      {
+        "type": "command",
+        "bash": "./copilot-adhbeep-success.sh",
+        "cwd": "$HOME/.oh-my-zsh/custom/plugins/adhbeep",
+        "timeoutSec": 5,
+        "comment": "Play success sound after write-effect tools complete"
+      }
+    ],
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "./copilot-adhbeep-alert.sh",
+        "cwd": "$HOME/.oh-my-zsh/custom/plugins/adhbeep",
+        "timeoutSec": 5,
+        "comment": "Play alert sound before asking for user input"
+      }
+    ]
+  }
+}

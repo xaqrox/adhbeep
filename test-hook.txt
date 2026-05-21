@@ -1,0 +1,2 @@
+Testing copilot hooks - this should trigger a success sound!
+Second edit at 21:27 - did you hear the Ping?
